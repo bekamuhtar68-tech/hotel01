@@ -1,0 +1,13 @@
+{
+  "name": "hotel-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm start --prefix backend",
+    "client": "npm start --prefix fronted"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
